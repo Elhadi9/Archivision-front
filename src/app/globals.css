@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Slightly larger font for Arabic text */
+  html[dir="rtl"] {
+    font-size: 105%;
+  }
+
+  /* Make section label text a bit larger in Arabic */
+  html[dir="rtl"] .section-label {
+    font-size: 0.9375rem; /* ~15px, between text-sm and text-base */
+    letter-spacing: 0.15em;
+  }
+
+  body {
+    @apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 py-20 md:px-12 lg:px-24 lg:py-28;
+  }
+
+  .container-wide {
+    @apply mx-auto max-w-7xl;
+  }
+
+  .heading-xl {
+    @apply font-display text-4xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-5xl lg:text-6xl;
+  }
+
+  .heading-lg {
+    @apply font-display text-3xl font-bold tracking-tight text-neutral-900 dark:text-white md:text-4xl;
+  }
+
+  .heading-md {
+    @apply font-display text-2xl font-semibold text-neutral-900 dark:text-white md:text-3xl;
+  }
+
+  .text-body {
+    @apply text-base leading-relaxed text-neutral-600 dark:text-neutral-300 md:text-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-none bg-primary-700 px-8 py-3 text-sm font-medium uppercase tracking-widest text-white transition-colors hover:bg-primary-800;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-none border-2 border-neutral-900 px-8 py-3 text-sm font-medium uppercase tracking-widest text-neutral-900 transition-colors hover:bg-neutral-900 hover:text-white dark:border-neutral-300 dark:text-neutral-300 dark:hover:bg-neutral-200 dark:hover:text-neutral-900;
+  }
+}
