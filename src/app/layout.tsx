@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   title: "Archivision | Architecture & Design Studio",
   description:
     "Archivision is an award-winning architecture and design studio creating spaces that inspire. Residential, commercial, interior, and landscape architecture.",
+  icons: {
+    icon: "/images/logo.png",
+    shortcut: "/images/logo.png",
+    apple: "/images/logo.png",
+  },
   keywords: [
     "architecture",
     "design studio",
@@ -55,3 +60,4 @@ export default function RootLayout({
     </html>
   );
 }
+
